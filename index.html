@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="DevAcademy" content="Comunidade de cursos e mentoria">
+    <link rel="stylesheet" href="./src/css/style.css">
+    <title>DevAcademy</title>
+</head>
+<body>
+    <header class="main-nav">
+        <div class="nav-content">
+            <div class="logo">DevAcademy</div>
+            <button class="hamburguer" id="btnMenu" aria-expanded="false" aria-label="Abrir Menu">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        <nav class="nav-links" id="menuLinks">
+            <ul>
+                <li><a href="#">Cursos</a></li>                
+                <li><a href="#">Mentoria</a></li>                
+                <li><a href="#">Comunidade</a></li>                
+                <li><a href="#">Entrar</a></li>                
+            </ul>
+        </nav>
+        </div>
+    </header>
+    <main>
+        <section class="area-pesquisa">     
+            <div class="div-input">
+                <input type="text" name="" id="filterInput" placeholder="Buscar Tecnologia (Ex: TypeScript...)" aria-label="Filtrar cursos">
+            </div>
+        </section>   
+            <div class="container-grid" id="containerGrid">
+                
+            </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Dev<span>Academy</span></h3>
+                <p>Acelerando carreiras Tech com foco no que o mercado realmente pede</p>
+            </div>
+            <div class="footer-col">
+                <h4>Explorar</h4>
+                <ul>
+                    <li>Cursos</li>
+                    <li>Mentoria</li>
+                    <li>Comunidade</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <form class="newsletter">
+                <input type="email" name="email" id="email" placeholder="E-mail" required>
+                <button type="submit">OK</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+<script type="module" src="src/js/script.js"></script>
+</body>
+</html>

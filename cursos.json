@@ -1,0 +1,13 @@
+[
+{"id": 1, "tipo": "Linguagens", "titulo": "TypeScript Fundamentals", "tag": "Domine a linguagem estática", "duracao": 20, "nivel": "Iniciante"},
+
+{"id": 2, "tipo": "Arquitetura", "titulo": "Arquitetura Clean", "tag": "Sistemas escaláveis e robustos", "duracao": 30, "nivel": "Avançado"},
+
+{"id": 3, "tipo": "Front-End", "titulo": "CSS Moderno", "tag": "Layout com Grid e Flexbox", "duracao": 10, "nivel": "Intermediário"},
+
+{"id": 4, "tipo": "Backend", "titulo": "Node.js Enterprise", "tag": "APIs escaláveis com padrões de mercado", "duracao": 200, "nivel": "Avançado"},
+
+{"id": 5, "tipo": "Linguagens", "titulo": "Javascript Fundamentals", "tag": "Domine a linguagem estática", "duracao": 30, "nivel": "Iniciante"},
+
+{"id": 6, "tipo": "Front-End", "titulo": "SASS", "tag": "Aprenda SASS", "duracao": 20, "nivel": "Intermediário"}
+]
